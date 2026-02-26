@@ -1,0 +1,8 @@
+{
+  "booth-1": {
+    "fullDescription": "Paragraph 1...\n\nParagraph 2...\n\nParagraph 3..."
+  },
+  "booth-2": {
+    "fullDescription": "Long text for booth 2..."
+  }
+}

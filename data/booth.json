@@ -1,0 +1,62 @@
+[
+    {
+        "id": "1",
+        "name": "Booth 1",
+        "image": "boothImages.englishCountrysideTwo",
+        "description": "This is the first booth.",
+        "date": "2025-06-07",
+        "time": "12:00 pm",
+        "location": "AAU Festival Hall",
+        "fullDescription": "boothText.boothDemoText"
+    },
+    {
+        "id": "2",
+        "name": "Booth 2",
+        "image": "flower.webp",
+        "description": "This is the second booth.",
+        "date": "2025-06-07",
+        "time": "12:00 pm",
+        "location": "AAU Festival Hall",
+        "fullDescription": "this is a very long description"
+    },
+    {
+        "id": "3",
+        "name": "Booth 3",
+        "image": "mountain.webp",
+        "description": "This is the third booth.",
+        "date": "2025-06-07",
+        "time": "12:00 pm",
+        "location": "AAU Festival Hall",
+        "fullDescription": "this is a very long description"
+    },
+    {
+        "id": "3",
+        "name": "Booth 3",
+        "image": "mountain.webp",
+        "description": "This is the third booth.",
+        "date": "2025-06-07",
+        "time": "12:00 pm",
+        "location": "AAU Festival Hall",
+        "fullDescription": "this is a very long description"
+    },
+    {
+        "id": "3",
+        "name": "Booth 3",
+        "image": "mountain.webp",
+        "description": "This is the third booth.",
+        "date": "2025-06-07",
+        "time": "12:00 pm",
+        "location": "AAU Festival Hall",
+        "fullDescription": "this is a very long description"
+    },
+    {
+        "id": "3",
+        "name": "Booth 3",
+        "image": "mountain.webp",
+        "description": "This is the third booth.",
+        "date": "2025-06-07",
+        "time": "12:00 pm",
+        "location": "AAU Festival Hall",
+        "fullDescription": "this is a very long description"
+    }
+]
